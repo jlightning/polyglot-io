@@ -49,5 +49,5 @@ export const lessonGeneratorAgent = new Agent({
   modelSettings: {
     reasoning: { effort: 'medium' },
   },
-  model: OPENAI_MODEL.GPT_6_LUNA,
+  model: OPENAI_MODEL.GPT_61_TERRA,
 });
