@@ -143,5 +143,5 @@ export const sentenceSplitterAgent = new Agent({
   modelSettings: {
     reasoning: { effort: 'medium' },
   },
-  model: OPENAI_MODEL.GPT_6_SOL,
+  model: OPENAI_MODEL.GPT_61_TERRA,
 });
